@@ -1,0 +1,19 @@
+{
+    "steps": [
+      {
+        "skill": "gmail.fetch",
+        "input": { "maxResults": 10 },
+        "output": "emails"
+      },
+      {
+        "skill": "groq.summarize",
+        "input": {},
+        "output": "summary"
+      },
+      {
+        "skill": "gmail.send",
+        "input": {},
+        "output": "status"
+      }
+    ]
+  }

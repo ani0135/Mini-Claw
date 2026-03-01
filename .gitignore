@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# OAuth credentials
+gmail_credentials.json
+token.json
+
+# Logs
+logs/
+*.log
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+*.tmp

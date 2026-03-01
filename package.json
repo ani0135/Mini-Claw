@@ -1,0 +1,20 @@
+{
+  "name": "mini-claw",
+  "version": "1.0.0",
+  "description": "Lightweight automation engine based on openclaw architecture with Gmail + Groq integration",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js daily-summary",
+    "run": "node index.js",
+    "generate-token": "node generate-token.js"
+  },
+  "author": "Aniket",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.0.0",
+    "dotenv": "^16.0.0",
+    "googleapis": "^130.0.0",
+    "node-cron": "^3.0.0"
+  }
+}
